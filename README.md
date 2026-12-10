@@ -11,6 +11,13 @@ I take a project from idea to a finished, tested product.
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://zabis558.github.io/shorts-factory-demo/"><img src="assets/6_shorts_factory.png" alt="Shorts Factory"></a>
+<p><b>Shorts Factory</b>: one idea becomes a finished vertical video (script, voiceover, editing, word-timed captions and music), then goes through a team review queue and is handed off to publishing via webhook or n8n.<br>
+👉 <a href="https://zabis558.github.io/shorts-factory-demo/"><b>Try the live demo</b></a></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://zabis558.github.io/applovin-creative-demo/"><img src="assets/1_creative_launch_pipeline.png" alt="Creative Launch Pipeline"></a>
 <p><b>Creative Launch Pipeline</b>: approved ad creatives are checked, approved by the team and launched in AppLovin, with a full report.<br>
